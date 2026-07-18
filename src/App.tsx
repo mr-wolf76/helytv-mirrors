@@ -4,7 +4,7 @@ import { AdSense } from './components/AdSense';
 
 const DOMAINS = [
   { url: 'https://helytv.xyz', status: 'Primary', label: 'Main Mirror' },
-  { url: 'https://helytv76.xyz', status: 'Backup', label: 'Old Mirror' },
+  { url: 'https://helytv76.xyz', status: 'Backup', label: 'Old Mirror -> Himalaya HD' },
 ];
 
 const FAQItem = ({ question, answer }: { question: string, answer: React.ReactNode }) => {
