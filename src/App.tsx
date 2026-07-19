@@ -3,8 +3,8 @@ import { Bookmark, Globe, ShieldAlert, ArrowRight, ExternalLink, Info, Tv, Chevr
 import { AdSense } from './components/AdSense';
 
 const DOMAINS = [
-  { url: 'https://helytv.xyz', status: 'Primary', label: 'Main Mirror' },
-  { url: 'https://helytv76.xyz', status: 'Backup', label: 'Old Mirror -> Himalaya HD' },
+  { url: 'https://helytv.xyz', status: 'Primary', label: 'Old Mirror' },
+  { url: 'https://helytv76.xyz', status: 'Backup', label: 'New Mirror' },
 ];
 
 const FAQItem = ({ question, answer }: { question: string, answer: React.ReactNode }) => {
