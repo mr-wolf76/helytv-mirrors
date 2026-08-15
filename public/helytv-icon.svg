@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#04070e" />
+    </linearGradient>
+    <linearGradient id="amber-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="tv-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shield / Rounded Rect -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg-grad)" stroke="#f59e0b" stroke-width="4" stroke-opacity="0.85" />
+  
+  <!-- Subtle screen grid / accent -->
+  <rect x="12" y="12" width="104" height="104" rx="20" fill="none" stroke="#334155" stroke-width="1.5" stroke-dasharray="3 3" />
+
+  <!-- TV Antenna subtle rays -->
+  <path d="M48 24 L64 36 L80 24" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="64" cy="36" r="3" fill="#fbbf24" />
+
+  <!-- Stylized Monogram "H" & Live Signal -->
+  <g transform="translate(24, 40)">
+    <!-- Left bar of H (White) -->
+    <rect x="0" y="4" width="14" height="52" rx="4" fill="#ffffff" />
+    
+    <!-- Crossbar of H (Amber) -->
+    <rect x="10" y="24" width="32" height="12" rx="3" fill="url(#amber-grad)" />
+    
+    <!-- Right bar of H (Amber/Gold) -->
+    <rect x="36" y="4" width="14" height="52" rx="4" fill="url(#amber-grad)" />
+
+    <!-- "TV" Badge in bottom right of monogram -->
+    <g transform="translate(54, 18)">
+      <rect x="0" y="0" width="28" height="26" rx="6" fill="#f59e0b" />
+      <text x="14" y="18" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="14" fill="#090d16" text-anchor="middle" letter-spacing="-0.5">TV</text>
+    </g>
+  </g>
+
+  <!-- Live Pulse Dot -->
+  <circle cx="106" cy="22" r="5" fill="#10b981" />
+  <circle cx="106" cy="22" r="8" fill="none" stroke="#10b981" stroke-width="1.5" opacity="0.6" />
+</svg>

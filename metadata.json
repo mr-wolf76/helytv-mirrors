@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Hely TV — Bookmark & Mirror Network",
+  "description": "Official bookmark portal and mirror network for Hely TV live sports streaming backup domains.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
