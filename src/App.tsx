@@ -171,13 +171,9 @@ export default function App() {
               Official Verified Live Sports Streaming Mirrors & Working Proxies
             </div>
 
-            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white tracking-tight leading-tight mb-2 sm:mb-2.5">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-black text-white tracking-tight leading-tight mb-3 sm:mb-4">
               Choose a Mirror to <span className="text-amber-500">Watch Live Sports Online</span>
             </h1>
-
-            <p className="text-slate-300 text-xs sm:text-sm md:text-base leading-relaxed mb-4 max-w-2xl">
-              Access uninterrupted, high-definition live streams for Cricket, Football, Formula 1, UFC, and NBA with 100% verified, fast-loading mirror links.
-            </p>
 
             <div className="flex flex-wrap items-center justify-center md:justify-start gap-2.5">
               <button
@@ -249,7 +245,7 @@ export default function App() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+            <div className="grid grid-cols-2 md:grid-cols-3 gap-2.5 sm:gap-4">
               {filteredSites.map((site, index) => (
                 <BookmarkCard key={site.id} site={site} indexNumber={index + 1} />
               ))}
@@ -381,34 +377,44 @@ export default function App() {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm text-slate-300">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-xs sm:text-sm text-slate-300">
             <div className="bg-[#141e30] p-4 rounded-xl border border-slate-800">
               <div className="flex items-center gap-2 font-bold text-white mb-2">
                 <Radio className="w-4 h-4 text-amber-400" />
-                <h3>HelyTV & HelyTV 76 Mirror</h3>
+                <h3>HelyTV & HelyTV 76</h3>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                <strong>HelyTV</strong> (<a href="https://helytv.xyz" className="text-amber-400 hover:underline">helytv.xyz</a>) and backup mirror <strong>HelyTV 76</strong> (<a href="https://helytv76.xyz" className="text-amber-400 hover:underline">helytv76.xyz</a>) deliver uninterrupted sports coverage for international cricket tournaments, IPL, T20 World Cups, football derbies, and UFC fight nights with fast-loading HD video servers.
+                <strong>HelyTV</strong> (<a href="https://helytv.xyz" className="text-amber-400 hover:underline">helytv.xyz</a>) and <strong>HelyTV 76</strong> (<a href="https://helytv76.xyz" className="text-amber-400 hover:underline">helytv76.xyz</a>) deliver uninterrupted sports coverage for international cricket, IPL, T20 World Cups, and UFC.
+              </p>
+            </div>
+
+            <div className="bg-[#141e30] p-4 rounded-xl border border-slate-800">
+              <div className="flex items-center gap-2 font-bold text-white mb-2">
+                <Trophy className="w-4 h-4 text-amber-500" />
+                <h3>ColaLive Mirror</h3>
+              </div>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                <strong>ColaLive</strong> (<a href="https://colalive.pages.dev/" className="text-amber-400 hover:underline">colalive.pages.dev</a>) provides complete coverage for live European football, Premier League, Champions League, and NBA basketball matches.
               </p>
             </div>
 
             <div className="bg-[#141e30] p-4 rounded-xl border border-slate-800">
               <div className="flex items-center gap-2 font-bold text-white mb-2">
                 <Zap className="w-4 h-4 text-emerald-400" />
-                <h3>YosinTV Mirror (yosintv76)</h3>
+                <h3>YosinTV Mirror</h3>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                <strong>YosinTV</strong> (<a href="https://yosintv76.pages.dev/" className="text-emerald-400 hover:underline">yosintv76.pages.dev</a>) specializes in low-latency feeds for live cricket (IPL 2025, ICC World Cup, Asia Cup, PSL), Indian Super League, Premier League, and Champions League matches with minimal buffer delays.
+                <strong>YosinTV</strong> (<a href="https://yosintv76.pages.dev/" className="text-emerald-400 hover:underline">yosintv76.pages.dev</a>) specializes in low-latency feeds for live cricket (IPL 2025, ICC World Cup, Asia Cup, PSL), Indian Super League, and football.
               </p>
             </div>
 
             <div className="bg-[#141e30] p-4 rounded-xl border border-slate-800">
               <div className="flex items-center gap-2 font-bold text-white mb-2">
                 <ShieldCheck className="w-4 h-4 text-blue-400" />
-                <h3>TimStreams & Streamed.st</h3>
+                <h3>TimStreams & Streamed</h3>
               </div>
               <p className="text-xs text-slate-400 leading-relaxed">
-                <strong>TimStreams</strong> (<a href="https://timstreams.pages.dev/" className="text-blue-400 hover:underline">timstreams.pages.dev</a>) and <strong>Streamed.st</strong> (<a href="https://streamed-bzh.pages.dev/" className="text-blue-400 hover:underline">streamed-bzh.pages.dev</a>) provide multi-language commentary feeds for Formula 1 Grand Prix, MotoGP, NBA Basketball, NFL, and international soccer leagues.
+                <strong>TimStreams</strong> (<a href="https://timstreams.pages.dev/" className="text-blue-400 hover:underline">timstreams.pages.dev</a>) and <strong>Streamed.st</strong> (<a href="https://streamed-bzh.pages.dev/" className="text-blue-400 hover:underline">streamed-bzh.pages.dev</a>) provide multi-language streams for F1, MotoGP, NBA, and NFL.
               </p>
             </div>
           </div>
@@ -428,15 +434,15 @@ export default function App() {
           <div className="space-y-2">
             <FAQItem 
               question="What is HelyTV and where can I find the official working links?" 
-              answer="HelyTV is a leading sports streaming directory portal. You can access all active working mirrors including HelyTV Official (helytv.xyz), YosinTV (yosintv76.pages.dev), TimStreams (timstreams.pages.dev), and Streamed.st (streamed-bzh.pages.dev) directly on this page."
+              answer="HelyTV is a leading sports streaming directory portal. You can access all active working mirrors including HelyTV Official (helytv.xyz), ColaLive (colalive.pages.dev), YosinTV (yosintv76.pages.dev), TimStreams (timstreams.pages.dev), and Streamed.st (streamed-bzh.pages.dev) directly on this page."
             />
             <FAQItem 
               question="How to watch Live Cricket & IPL free on HelyTV?" 
-              answer="To watch Live Cricket (including IPL, T20 World Cup, and international bilateral matches), select any mirror on our list (such as Mirror #1 HelyTV or Mirror #2 YosinTV). All streams load in high definition without subscriptions."
+              answer="To watch Live Cricket (including IPL, T20 World Cup, and international bilateral matches), select any mirror on our list (such as Mirror #1 HelyTV or Mirror #3 YosinTV). All streams load in high definition without subscriptions."
             />
             <FAQItem 
               question="What should I do if a mirror link is blocked by my internet service provider (ISP)?" 
-              answer="If any domain is temporarily blocked or slow on your ISP, simply choose another mirror from our list (such as Mirror #2 YosinTV, Mirror #3 TimStreams, or Mirror #5 HelyTV76). All mirrors broadcast the exact same live match feeds."
+              answer="If any domain is temporarily blocked or slow on your ISP, simply choose another mirror from our list (such as Mirror #2 ColaLive, Mirror #3 YosinTV, Mirror #4 TimStreams, or Mirror #6 HelyTV76). All mirrors broadcast the exact same live match feeds."
             />
             <FAQItem 
               question="Do I need to download any app, player, or create an account?" 
