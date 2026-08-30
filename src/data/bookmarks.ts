@@ -45,7 +45,7 @@ export const POPULAR_SITES: BookmarkSite[] = [
     adLevel: 'low-ads',
     adScore: 1,
     isPrimary: true,
-    customFavicon: 'https://yosin-tv.getemoji.online/logo.png',
+    customFavicon: 'https://www.yosin-tv.net/logo.png',
     logoBg: 'bg-white',
     description: 'High-speed official YosinTV mirror for buffer-free live cricket, ISL, and international football matches.',
     highlights: [],
