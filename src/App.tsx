@@ -20,6 +20,7 @@ import { AdSense } from './components/AdSense';
 import { POPULAR_SITES } from './data/bookmarks';
 import { BookmarkCard } from './components/BookmarkCard';
 import { ShareModal } from './components/ShareModal';
+import { PWAInstallPrompt, HeaderInstallButton } from './components/PWAInstallPrompt';
 
 const FAQItem = ({ question, answer }: { question: string, answer: React.ReactNode }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -123,6 +124,7 @@ export default function App() {
 
           {/* Header Actions */}
           <div className="flex items-center gap-2 sm:gap-2.5">
+            <HeaderInstallButton />
             <button
               onClick={handleShareClick}
               id="header-share-btn"
@@ -161,7 +163,7 @@ export default function App() {
       </header>
 
       {/* Hero Welcome Banner */}
-      <section className="pt-18 sm:pt-20 pb-4 sm:pb-6 px-3 sm:px-6 max-w-6xl mx-auto w-full" aria-label="Official Streaming Directory Overview">
+      <section className="pt-18 sm:pt-20 pb-4 sm:pb-6 px-3 sm:px-6 max-w-6xl mx-auto w-full google-ad-ignore" data-google-ad-ignore="true" aria-label="Official Streaming Directory Overview">
         <div className="rounded-2xl bg-gradient-to-b from-[#111c30] via-[#0f172a] to-[#0b1220] border border-slate-800 p-4 sm:p-6 md:p-8 relative overflow-hidden shadow-xl text-center md:text-left">
           <div className="absolute -right-16 -top-16 w-60 h-60 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
@@ -198,7 +200,7 @@ export default function App() {
       <main className="flex-grow max-w-6xl mx-auto px-3 sm:px-6 pb-12 w-full space-y-8 sm:space-y-10">
 
         {/* Official Mirrors Grid Section */}
-        <section aria-label="Official Streaming Mirrors" id="mirrors">
+        <section aria-label="Official Streaming Mirrors" id="mirrors" className="google-ad-ignore" data-google-ad-ignore="true">
           {/* Header & Search */}
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 mb-4 sm:mb-5">
             <div>
@@ -469,6 +471,9 @@ export default function App() {
         </div>
 
       </main>
+
+      {/* Install App First-Visit Prompt & iOS Guide */}
+      <PWAInstallPrompt />
 
       {/* Share Modal for all device apps & direct sharing */}
       <ShareModal 

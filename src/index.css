@@ -39,3 +39,20 @@ body {
   0%, 100% { opacity: 1; transform: scale(1); }
   50% { opacity: 0.5; transform: scale(1.3); }
 }
+
+/* Suppress Google Auto-Ads placed above or inside the Official Streaming Mirrors section */
+#mirrors .google-auto-placed,
+main > .google-auto-placed:first-child,
+.google-ad-ignore .google-auto-placed,
+.google-auto-placed:has(+ #mirrors),
+.google-auto-placed:has(+ [aria-label="Official Streaming Mirrors"]) {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+  max-height: 0 !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}

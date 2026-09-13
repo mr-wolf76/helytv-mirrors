@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "HelyTV Official — Live Sports Mirrors",
+  "short_name": "HelyTV",
+  "description": "Official directory of verified working mirrors for HelyTV, ColaLive, YosinTV, TimStreams, and Streamed.st.",
+  "theme_color": "#070b14",
+  "background_color": "#070b14",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
